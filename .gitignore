@@ -15,10 +15,6 @@ venv/
 env/
 ENV/
 
-# Data & outputs (potentially large / generated)
-data/
-output/
-
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
@@ -38,3 +34,7 @@ Thumbs.db
 
 # Environment variables
 .env
+
+# Raw analysis output (heavy, regenerated locally). Only site/ is published.
+output/
+data/
