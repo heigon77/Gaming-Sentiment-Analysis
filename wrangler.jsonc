@@ -1,0 +1,9 @@
+{
+  // Static-assets Worker: serves the pre-generated dashboard in ./site
+  // (no server code, no build step — the analysis runs locally via main.py).
+  "name": "soulslike-sentiment",
+  "compatibility_date": "2026-06-18",
+  "assets": {
+    "directory": "./site"
+  }
+}
